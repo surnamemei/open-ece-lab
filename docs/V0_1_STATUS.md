@@ -1,5 +1,10 @@
 # OpenECE Lab v0.1 status: RELEASE CANDIDATE
 
+**12 December 2026 update** · The public preview tag `v0.1.0-rc.1` packages
+`0.1.0rc1`. All 277 tests passed locally on Windows with Python 3.13.
+The synthetic RC example passed all three limits. Physical measurements and
+external validation remain open. The September verification record follows.
+
 | | |
 | --- | --- |
 | Status | **v0.1 RELEASE CANDIDATE.** Not a final public release (see "Public-release readiness"). |

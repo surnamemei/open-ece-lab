@@ -1,5 +1,10 @@
 # OpenECE Lab
 
+**v0.1.0-rc.1** · [Download the source and examples](https://github.com/surnamemei/open-ece-lab/archive/refs/tags/v0.1.0-rc.1.zip) · [Validation status](docs/V0_1_STATUS.md)
+
+Try the synthetic RC filter below on a laptop. Real instrument exports and independent
+user feedback are still needed before the stable release.
+
 OpenECE Lab is a hardware-agnostic measurement, analysis and validation tool for electronics,
 control and signal-processing work. It takes measured (or simulated) data, runs an engineering
 analysis, checks the results against a specification, and writes a traceable **run record**
@@ -33,7 +38,7 @@ mock instruments. No vendor SDK (for example Analog Discovery) is a dependency.
 Requires Python 3.11 or newer on Windows or Linux (macOS should work but is not tested in CI).
 
 ```bash
-git clone <your repository URL> open-ece-lab
+git clone https://github.com/surnamemei/open-ece-lab.git
 cd open-ece-lab
 ```
 
@@ -57,6 +62,7 @@ pip install -e ".[dev]"
 ```
 
 The dependencies are numpy, scipy, matplotlib and PyYAML, plus pytest for development.
+If installing from a wheel, download the matching source archive for the example data and specs.
 
 ## 3-minute quick start
 

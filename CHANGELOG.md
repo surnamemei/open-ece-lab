@@ -1,6 +1,10 @@
 # Changelog
 
-## 0.1.0 (unreleased): first usable version, no hardware required
+## 0.1.0rc1 (2026-12-12)
+
+First release candidate for file-based analysis and simulated measurements.
+The source archive includes the example data and YAML specs. The wheel contains
+the CLI and Python library. Physical instrument validation remains open.
 
 ### Added
 - File import (`openece.io`): CSV/TSV/TXT with delimiter, header, units-row, comment,
